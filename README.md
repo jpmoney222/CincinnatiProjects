@@ -6,13 +6,14 @@ Designed and configured a self-hosted homelab using a Debian-based Linux system 
 
 The homelab hosts three primary services: Pi-hole for network-wide DNS filtering, Navidrome for self-hosted music streaming, and WG-Easy for WireGuard VPN management.
 
+Specifications
+
     Operating System: Debian-based Linux
     Containerization: Docker, Docker Compose
     DNS & Network Filtering: Pi-hole
     Media Server: Navidrome
     VPN & Remote Access: WireGuard, WG-Easy
 
-Services & Implementation
 Pi-hole – Network-Wide DNS Filtering
 
     Deployed Pi-hole in a Docker container to provide network-wide DNS filtering.
