@@ -5,7 +5,6 @@ Project Overview
 Designed and configured a self-hosted homelab using a Debian-based Linux system and Docker to deploy and manage multiple network services. This project provided hands-on experience with Linux system administration, containerization, DNS management, network security, and VPN configuration.
 
 The homelab hosts three primary services: Pi-hole for network-wide DNS filtering, Navidrome for self-hosted music streaming, and WG-Easy for WireGuard VPN management.
-Technologies Used
 
     Operating System: Debian-based Linux
     Containerization: Docker, Docker Compose
